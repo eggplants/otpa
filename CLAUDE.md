@@ -27,8 +27,6 @@ uv run pdoc otpa -o ./docs --docformat google  # generate API docs
 
 Or via mise: `mise run pytest`, `mise run pytest-cov`, `mise run pre-commit` (ruff + ty +
 pymarkdown + pyproject-fmt), `mise run ci` (pre-commit + pytest-cov) — this is what CI runs.
-`mise run renovate-validate` checks `.github/renovate.json`, and `mise run renovate-dry-run`
-reports what Renovate would raise, changing nothing.
 
 Renovate (`.github/renovate.json`) raises the action and image digests, the tools in
 `mise.toml` and `uv.lock` once a month. The tool versions in `mise.toml` are exact for its
